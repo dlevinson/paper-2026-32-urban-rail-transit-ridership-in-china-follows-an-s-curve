@@ -18,5 +18,15 @@
   "pages": 8,
   "sha256": "5e67838b14d38646d237d2a1fc6d25c55a0ca01fee93b81096a966141f9a9987",
   "complete_ending": "Final page includes Zhengzhou Municipal Statistics Bureau reference and printed page 8.",
-  "metadata_authority": "Publisher PDF and citation metadata; Crossref HTTP 404 at intake on 2026-12-01."
+  "metadata_authority": "Publisher PDF and citation metadata. Crossref verified the DOI, title, authors, journal and publication date on 1 December 2026.",
+  "analysis_archive": {
+    "url": "https://github.com/YuanLianggg/scurve_china_urt_ridership",
+    "checked_commit": "96140ece46dc2c4ce24241b59149443c1c19a0f4",
+    "checked_on": "2026-12-01",
+    "contents": [
+      "analysis notebook",
+      "annual ridership and network size",
+      "2025 city characteristics"
+    ]
+  }
 }

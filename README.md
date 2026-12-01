@@ -8,6 +8,6 @@ This repository preserves the complete eight-page publisher Version of Record, i
 
 Article © 2026 Yuan Liang, Wai Yuen Szeto and David Levinson, licensed under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-This is a publication archive. A matching local computational notebook has been identified, but the required source workbook and code release permissions are still under review. No data/code release or full computational reproduction is claimed here.
+Yuan Liang deposited the analysis notebook and both input workbooks. [Public data and code](https://github.com/YuanLianggg/scurve_china_urt_ridership).
 
 See PUBLICATION_PROVENANCE.json and SHA256SUMS for source and integrity evidence.
